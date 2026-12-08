@@ -1,0 +1,20 @@
+{
+  "name": "geeadd",
+  "package": "geeadd",
+  "version": "1.0.0",
+  "title": "مكتبة geeadd للغة APL",
+  "description": "مكتبة geeadd للغة APL. كلمات عربية للغة APL تلف حزمة geeadd.",
+  "entry": "geeadd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "geeadd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "geeadd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-geeadd"
+}
